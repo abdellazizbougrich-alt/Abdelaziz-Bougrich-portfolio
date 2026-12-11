@@ -1477,7 +1477,10 @@ document.addEventListener('DOMContentLoaded', () => {
         d.classList.toggle('is-active', n === i);
         d.setAttribute('aria-selected', n === i ? 'true' : 'false');
       });
-      pills.forEach((p, n) => p.classList.toggle('is-active', n === i));
+      pills.forEach((p, n) => {
+        p.classList.toggle('is-active', n === i);
+        p.setAttribute('aria-selected', n === i ? 'true' : 'false');
+      });
       if (counterEl) {
         counterEl.textContent = `0${i + 1} / 0${count}`;
       }

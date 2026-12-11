@@ -4288,10 +4288,6 @@ main {
   background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.08), transparent);
 }
 
-[data-theme="light"] .port-soft-kicker {
-  color: var(--cold-cobalt);
-}
-
 [data-theme="light"] .port-soft-title {
   color: var(--text-primary);
   text-shadow: none;
@@ -4432,15 +4428,6 @@ main {
   padding-right: 4.5rem;
 }
 
-.port-soft-kicker {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #7dd3fc;
-}
-
 .port-soft-title {
   font-family: var(--font-display);
   font-size: clamp(1.3rem, 2.2vw, 1.65rem);
@@ -4479,18 +4466,17 @@ main {
   }
 }
 
-/* Slider Controls Bar */
+/* Streamlined Slider Controls Bar */
 .port-soft-controls {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 0.85rem;
-  margin-top: 0.45rem;
+  margin-top: 0.55rem;
 }
 
 .port-soft-btn {
-  width: 42px;
-  height: 42px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   border: 1.5px solid rgba(56, 189, 248, 0.42);
   background: rgba(15, 23, 42, 0.85);
@@ -4522,58 +4508,8 @@ main {
   transform: scale(0.95);
 }
 
-.port-soft-dots {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.port-soft-dot {
-  min-width: 38px;
-  height: 32px;
-  padding: 0 0.65rem;
-  border-radius: var(--radius-pill);
-  border: 1.5px solid rgba(56, 189, 248, 0.3);
-  background: rgba(15, 23, 42, 0.65);
-  color: #93c5fd;
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-[data-theme="light"] .port-soft-dot {
-  background: #eff6ff;
-  border-color: #bfdbfe;
-  color: #1d4ed8;
-}
-
-.port-soft-dot:hover {
-  border-color: var(--cold-cyan);
-  color: #ffffff;
-  background: rgba(37, 99, 235, 0.35);
-}
-
-[data-theme="light"] .port-soft-dot:hover {
-  background: #dbeafe;
-  border-color: #2563eb;
-  color: #1e3a8a;
-}
-
-.port-soft-dot.is-active {
-  min-width: 52px;
-  background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
-  border-color: #7dd3fc;
-  color: #ffffff;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.48), inset 0 -2px 0 var(--accent-red);
-  transform: translateY(-1px);
-}
-
 .port-soft-progress {
-  margin-top: 0.75rem;
+  flex: 1;
   height: 6px;
   border-radius: var(--radius-pill);
   background: rgba(56, 189, 248, 0.16);
@@ -4602,50 +4538,50 @@ main {
   to { transform: scaleX(1); }
 }
 
-/* ─── E. Interactive Soft Skill Selector Grid (`.sv2-pills`) ─── */
+/* ─── E. Compact Slide Selector Tabs (`.sv2-pills`) ─── */
 .sv2-block--soft .sv2-pills {
   order: 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.8rem;
+  gap: 0.7rem;
   flex: 1;
+  align-content: start;
 }
 
 .sv2-block--soft .sv2-pill {
   cursor: pointer;
-  padding: 0.85rem 1.05rem;
-  border-radius: 14px;
-  border: 1px solid rgba(56, 189, 248, 0.22);
-  border-left: 3.5px solid var(--cold-blue);
-  background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(11, 18, 32, 0.75) 100%);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.26);
+  padding: 0.78rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-left: 3px solid var(--cold-blue);
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.82) 0%, rgba(11, 18, 32, 0.72) 100%);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+  gap: 0.72rem;
 }
 
 [data-theme="light"] .sv2-block--soft .sv2-pill {
   background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
-  border-color: rgba(37, 99, 235, 0.2);
-  border-left: 3.5px solid var(--cold-blue);
+  border-color: rgba(37, 99, 235, 0.18);
+  border-left: 3px solid var(--cold-blue);
 }
 
-.sv2-block--soft .sv2-pill svg {
-  width: 38px;
-  height: 38px;
-  padding: 8px;
-  border-radius: 10px;
-  background: rgba(37, 99, 235, 0.14);
-  border: 1px solid rgba(56, 189, 248, 0.34);
-  color: #38bdf8;
-  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.15);
+.pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(56, 189, 248, 0.45);
+  border: 1px solid rgba(125, 211, 252, 0.6);
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-[data-theme="light"] .sv2-block--soft .sv2-pill svg {
-  background: #eff6ff;
-  border-color: #93c5fd;
-  color: var(--cold-blue);
+[data-theme="light"] .pill-dot {
+  background: rgba(37, 99, 235, 0.28);
+  border-color: rgba(37, 99, 235, 0.5);
 }
 
 .sv2-block--soft .sv2-pill .pill-text {
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 700;
   letter-spacing: 0.02em;
   line-height: 1.3;
@@ -4655,33 +4591,13 @@ main {
   display: none;
 }
 
-.pill-num {
-  margin-left: auto;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 700;
-  padding: 0.2rem 0.48rem;
-  border-radius: 99px;
-  background: rgba(37, 99, 235, 0.14);
-  border: 1px solid rgba(56, 189, 248, 0.28);
-  color: #93c5fd;
-  flex-shrink: 0;
-  transition: all 0.25s ease;
-}
-
-[data-theme="light"] .pill-num {
-  background: #eff6ff;
-  border-color: #bfdbfe;
-  color: #1d4ed8;
-}
-
 .sv2-block--soft .sv2-pill:hover,
 .sv2-block--soft .sv2-pill.is-active {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   border-color: var(--cold-cyan);
   border-left-color: var(--accent-red);
   background: linear-gradient(135deg, rgba(37, 99, 235, 0.24) 0%, rgba(15, 23, 42, 0.92) 100%);
-  box-shadow: 0 12px 26px -6px rgba(14, 165, 233, 0.32);
+  box-shadow: 0 10px 22px -6px rgba(14, 165, 233, 0.3);
 }
 
 [data-theme="light"] .sv2-block--soft .sv2-pill:hover,
@@ -4689,23 +4605,15 @@ main {
   background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
   border-color: var(--cold-blue);
   border-left-color: var(--accent-red);
-  box-shadow: 0 10px 24px -6px rgba(37, 99, 235, 0.2);
+  box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.18);
 }
 
-.sv2-block--soft .sv2-pill:hover svg,
-.sv2-block--soft .sv2-pill.is-active svg {
-  background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
-  border-color: #7dd3fc;
-  color: #ffffff;
-  transform: scale(1.06);
-  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.45);
-}
-
-.sv2-block--soft .sv2-pill:hover .pill-num,
-.sv2-block--soft .sv2-pill.is-active .pill-num {
-  background: var(--cold-cobalt);
-  border-color: #7dd3fc;
-  color: #ffffff;
+.sv2-block--soft .sv2-pill:hover .pill-dot,
+.sv2-block--soft .sv2-pill.is-active .pill-dot {
+  background: var(--accent-red);
+  border-color: #fca5a5;
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.75);
+  transform: scale(1.2);
 }
 
 /* ─── F. Driving Licences Right-Side Executive Presentation (`.driving-showcase-box.soft-right-col`) ─── */
@@ -5082,17 +4990,6 @@ main {
 
   .port-soft-desc {
     font-size: 0.9rem;
-  }
-
-  .port-soft-dot {
-    min-width: 34px;
-    height: 30px;
-    padding: 0 0.48rem;
-    font-size: 0.72rem;
-  }
-
-  .port-soft-dot.is-active {
-    min-width: 44px;
   }
 
   .sv2-block--soft .sv2-pills {
